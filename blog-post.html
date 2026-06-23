@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday, My Love!</title>
+    <style>
+        :root {
+            --primary-pink: #ff6b81;
+            --soft-pink: #ffafbd;
+            --dark-pink: #ee5253;
+            --cream: #fff5f5;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, var(--soft-pink), #ffc3a0);
+            color: #333;
+            text-align: center;
+            overflow-x: hidden;
+        }
+
+        /* Hero Section */
+        header {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+            padding: 20px;
+        }
+
+        h1 {
+            font-size: 3.5rem;
+            color: white;
+            text-shadow: 2px 4px 8px rgba(0, 0, 0, 0.15);
+            margin-bottom: 10px;
+            animation: heartbeat 1.5s infinite alternate;
+        }
+
+        .subtitle {
+            font-size: 1.5rem;
+            color: #fff;
+            font-style: italic;
+            font-weight: 300;
+        }
+
+        /* Message Section */
+        .love-letter {
+            background: white;
+            max-width: 600px;
+            margin: 40px auto;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            line-height: 1.8;
+            font-size: 1.1rem;
+            border-left: 5px solid var(--primary-pink);
+        }
+
+        /* Photo Gallery */
+        .gallery-container {
+            padding: 40px 20px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .gallery-title {
+            color: white;
+            font-size: 2rem;
+            margin-bottom: 30px;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        .photo-card {
+            background: white;
+            padding: 15px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            transition: transform 0.3s ease;
+        }
+
+        .photo-card:hover {
+            transform: translateY(-5px) rotate(2deg);
+        }
+
+        .photo-card img {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .photo-caption {
+            margin-top: 15px;
+            font-weight: 600;
+            color: var(--dark-pink);
+        }
+
+        /* Floating Hearts Animation */
+        .heart {
+            position: absolute;
+            color: rgba(255, 107, 129, 0.4);
+            font-size: 24px;
+            animation: float up 4s linear infinite;
+            bottom: -50px;
+        }
+
+        @keyframes heartbeat {
+            from { transform: scale(1); }
+            to { transform: scale(1.05); }
+        }
+
+        footer {
+            padding: 40px;
+            color: white;
+            font-weight: 500;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 600px) {
+            h1 { font-size: 2.5rem; }
+            .love-letter { margin: 20px; padding: 20px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Hero Header -->
+    <header id="header">
+        <h1>Happy Birthday, Beautiful! 🎂</h1>
+        <p class="subtitle">To the one who holds my heart forever...</p>
+    </header>
+
+    <!-- Love Message -->
+    <section class="love-letter">
+        <p>❤️ <strong>My strong women</strong></p>
+         <!-- Photo 3 -->
+            <div class="photo-card">
+                <!-- Replace 'photo3.jpg' with your actual image path -->
+                <img src="AI.jpeg" alt="Simply stunning">
+                <p class="photo-caption">Happy 18th birthday My Girl.</p>
+            </div>
+        <br>
+        <p>On this incredibly special day, I want to remind you of how much you mean to me. You bring so much light, laughter, and warmth into my world just by being you.</p>
+        <br>
+        <p>Thank you for all the beautiful memories we've shared, and for the countless ones we have yet to make. I hope your day is as bright, beautiful, and absolutely perfect as your smile.</p>
+        <br>
+        <p><strong>Happy Birthday! I love you to the moon and back.</strong></p>
+    </section>
+
+    <!-- Photo Gallery -->
+    <section class="gallery-container">
+        <h2 class="gallery-title">Some of My Favorite Moments With You ✨</h2>
+        <div class="gallery">
+
+             <!-- Photo 1 -->
+            <div class="photo-card">
+                <!-- Replace 'photo1.jpg' with your actual image path -->
+                <img src="girll.jpeg" alt="Your beautiful smile">
+                <p class="photo-caption">That gorgeous girl I fall for every day.</p>
+            </div>
+
+            
+            <!-- Photo 1 -->
+            <div class="photo-card">
+                <!-- Replace 'photo1.jpg' with your actual image path -->
+                <img src="smile.jpeg" alt="Your beautiful smile">
+                <p class="photo-caption">kutty sree....</p>
+            </div>
+
+            <!-- Photo 2 -->
+            <div class="photo-card">
+                <!-- Replace 'photo2.jpg' with your actual image path -->
+                <img src="together.jpeg" alt="A favorite memory">
+                <p class="photo-caption">One of my absolute favorite memories with you.</p>
+            </div>
+
+            <!-- Photo 3 -->
+            <div class="photo-card">
+                <!-- Replace 'photo3.jpg' with your actual image path -->
+                <img src="moments.jpeg" alt="Simply stunning">
+                <p class="photo-caption">Forever captivated </p>
+            </div>
+            <!-- Photo 3 -->
+            <div class="photo-card">
+                <!-- Replace 'photo3.jpg' with your actual image path -->
+                <img src="noname.jpeg" alt="Simply stunning">
+                <p class="photo-caption">With my girl...</p>
+            </div>
+
+             <!-- Photo 3 -->
+            <div class="photo-card">
+                <!-- Replace 'photo3.jpg' with your actual image path -->
+                <img src="bubb.jpeg" alt="Simply stunning">
+                <p class="photo-caption">My constant</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>Made with love, always & forever ❤️</p>
+    </footer>
+
+    <!-- Background Animation Script -->
+    <script>
+        function createHeart() {
+            const heart = document.createElement('div');
+            heart.classList.add('heart');
+            heart.innerHTML = '❤️';
+            heart.style.left = Math.random() * 100 + 'vw';
+            heart.style.animationDuration = Math.random() * 3 + 2 + 's';
+            heart.style.fontSize = Math.random() * 20 + 15 + 'px';
+            
+            document.getElementById('header').appendChild(heart);
+
+            setTimeout(() => {
+                heart.remove();
+            }, 5000);
+        }
+
+        setInterval(createHeart, 300);
+    </script>
+
+</body>
+</html>
